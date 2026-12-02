@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env*)",
+      "Read(**/.dev.vars*)",
+      "Bash(op read:*)",
+      "Bash(op item get:*)",
+      "Bash(op inject:*)",
+      "Bash(printenv:*)",
+      "Bash(wrangler secret get:*)",
+      "Bash(git push origin main:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)"
+    ],
+    "ask": [
+      "Bash(gh pr merge:*)",
+      "Bash(gh api:*)",
+      "mcp__github__merge_pull_request"
+    ]
+  }
+}
