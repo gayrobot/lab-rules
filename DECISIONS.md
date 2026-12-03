@@ -2,6 +2,10 @@
 
 Policy decisions only, newest first. The specifics of a decision (which system, which object, which endpoint) are recorded in the repo it's about.
 
+## 2026-12-03 (Skylar)
+
+- **Wording fix in `modules/autonomy.md`, "Enforcement".** It said merges are on the `ask` list "(this repo does)", which read wrongly from inside the repos that import it. Only this repo asks before merges; Standard repos follow the policy without the prompt. No rule changes.
+
 ## 2026-12-02 (Skylar)
 
 - **This repo exists.** One public repo holds the rules shared by the lab projects. It's a small core every repo imports, plus modules each opts into. Each repo keeps its own exceptions.
