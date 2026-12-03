@@ -37,4 +37,8 @@ Adopted by Skylar on 2026-12-02, and open to change. Each repo's `CLAUDE.md` nam
 
 ## Enforcement
 
-GitHub can't tell Claude apart from Skylar on a one-person account, so these rules are enforced in Claude Code: each repo's `.claude/settings.json` puts merge commands on its `ask` list where Skylar must confirm (this repo does), and its `deny` list holds what Claude must never run.
+GitHub can't tell Claude apart from Skylar on a one-person account, so these rules are enforced in Claude Code, through each repo's `.claude/settings.json`:
+
+- Its `deny` list holds what Claude must never run.
+- In a Standard repo, merges aren't on the `ask` list: Claude decides by this policy whether it may merge, and a PR that waits for Skylar waits because Claude doesn't merge it.
+- In `gayrobot/lab-rules`, where every PR waits for Skylar, merge commands are on the `ask` list, so Claude Code asks Skylar before it runs one.
